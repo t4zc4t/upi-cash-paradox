@@ -1,0 +1,31 @@
+month,type,band,volume_mn,value_crore,volume_share_pct,value_share_pct,source
+2022-11,P2M,Rs 0 to 500,3245.61,39075.51,,,https://www.npci.org.in/product/ecosystem-statistics/upi
+2022-11,P2M,Rs 501 to 2000,461.49,47269.76,,,https://www.npci.org.in/product/ecosystem-statistics/upi
+2022-11,P2M,Above Rs 2000,200.86,182646.35,,,https://www.npci.org.in/product/ecosystem-statistics/upi
+2022-11,P2P,Rs 0 to 500,1885.73,30045.87,,,https://www.npci.org.in/product/ecosystem-statistics/upi
+2022-11,P2P,Rs 501 to 2000,735.18,89818.39,,,https://www.npci.org.in/product/ecosystem-statistics/upi
+2022-11,P2P,Above Rs 2000,780.59,801737.51,,,https://www.npci.org.in/product/ecosystem-statistics/upi
+2023-11,P2M,Rs 0 to 500,5515.76,63929.43,,,https://www.npci.org.in/product/ecosystem-statistics/upi
+2023-11,P2M,Rs 501 to 2000,742.23,76550.59,,,https://www.npci.org.in/product/ecosystem-statistics/upi
+2023-11,P2M,Above Rs 2000,327.82,306393.77,,,https://www.npci.org.in/product/ecosystem-statistics/upi
+2023-11,P2P,Rs 0 to 500,2550.31,42245.27,,,https://www.npci.org.in/product/ecosystem-statistics/upi
+2023-11,P2P,Rs 501 to 2000,1032.86,126555.98,,,https://www.npci.org.in/product/ecosystem-statistics/upi
+2023-11,P2P,Above Rs 2000,1066.30,1124065.56,,,https://www.npci.org.in/product/ecosystem-statistics/upi
+2024-11,P2M,Rs 0 to 500,,,85,16,https://www.npci.org.in/product/ecosystem-statistics/upi
+2024-11,P2M,Rs 501 to 2000,,,10,17,https://www.npci.org.in/product/ecosystem-statistics/upi
+2024-11,P2M,Above Rs 2000,,,5,67,https://www.npci.org.in/product/ecosystem-statistics/upi
+2024-11,P2P,Rs 0 to 500,,,57,3,https://www.npci.org.in/product/ecosystem-statistics/upi
+2024-11,P2P,Rs 501 to 2000,,,21,10,https://www.npci.org.in/product/ecosystem-statistics/upi
+2024-11,P2P,Above Rs 2000,,,22,87,https://www.npci.org.in/product/ecosystem-statistics/upi
+2025-11,P2M,Rs 0 to 500,,,86,15,https://www.npci.org.in/product/ecosystem-statistics/upi
+2025-11,P2M,Rs 501 to 2000,,,10,17,https://www.npci.org.in/product/ecosystem-statistics/upi
+2025-11,P2M,Above Rs 2000,,,4,68,https://www.npci.org.in/product/ecosystem-statistics/upi
+2025-11,P2P,Rs 0 to 500,,,60,4,https://www.npci.org.in/product/ecosystem-statistics/upi
+2025-11,P2P,Rs 501 to 2000,,,20,10,https://www.npci.org.in/product/ecosystem-statistics/upi
+2025-11,P2P,Above Rs 2000,,,20,86,https://www.npci.org.in/product/ecosystem-statistics/upi
+2026-11,P2M,Rs 0 to 500,,,85,15,https://www.npci.org.in/product/ecosystem-statistics/upi
+2026-11,P2M,Rs 501 to 2000,,,10,17,https://www.npci.org.in/product/ecosystem-statistics/upi
+2026-11,P2M,Above Rs 2000,,,5,68,https://www.npci.org.in/product/ecosystem-statistics/upi
+2026-11,P2P,Rs 0 to 500,,,61,4,https://www.npci.org.in/product/ecosystem-statistics/upi
+2026-11,P2P,Rs 501 to 2000,,,21,11,https://www.npci.org.in/product/ecosystem-statistics/upi
+2026-11,P2P,Above Rs 2000,,,18,85,https://www.npci.org.in/product/ecosystem-statistics/upi

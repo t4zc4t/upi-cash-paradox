@@ -1,0 +1,7 @@
+month,item,volume_lakh,value_crore,source
+2025-10,Cash withdrawal at ATMs,4661.98,251643,https://www.rbi.org.in/Scripts/PSIUserView.aspx?Id=65
+2026-10,Cash withdrawal at ATMs,4228.78,234223,https://www.rbi.org.in/Scripts/PSIUserView.aspx?Id=65
+2025-10,Cash withdrawal at micro ATMs (AePS),1084.34,29379,https://www.rbi.org.in/Scripts/PSIUserView.aspx?Id=65
+2026-10,Cash withdrawal at micro ATMs (AePS),990.84,24383,https://www.rbi.org.in/Scripts/PSIUserView.aspx?Id=65
+2025-10,UPI,207009.21,2727791,https://www.rbi.org.in/Scripts/PSIUserView.aspx?Id=65
+2026-10,UPI,254666.92,3152929,https://www.rbi.org.in/Scripts/PSIUserView.aspx?Id=65
